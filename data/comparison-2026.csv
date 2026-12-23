@@ -1,0 +1,8 @@
+service,url,production_model,starting_price_usd,free_personalized_preview_no_login,standard_delivery,rush_24h_fee_usd,offline_mp3_on_screen,languages,checked_date
+BlessingTune,https://blessingtune.com/,AI-assisted (Gemini optional lyrics + Suno vocals/music),29.99 (2 full MP3 takes),Yes (60s sung preview + 300 dpi card),Minutes,0,Yes,8 (EN/ZH-CN/ZH-TW/ES/FR/JA/KO/DE),2026-12-22
+Songfinch (Original),https://www.songfinch.com/,Human singer-songwriter (no AI),179.99+,No (portfolio demos only),4-7 days,Extra (20-200+),Account delivery,Primarily English,2026-11
+Songlorious,https://www.songlorious.com/,AI-assisted + licensed voices,~180 (2 min),No (~$5 nonrefundable preview deposit),Multi-day,Extra,Account delivery,Primarily English,2026-11
+PrayerSong.com,https://prayersong.com/,Faith-focused studio,49 (U.S. promo),No,7 days,59,Verify checkout,Primarily English,2026-11
+DivineSong,https://divinesong.com/,Faith-focused studio,99,No,7 days,Unlisted,Verify checkout,Primarily English,2026-11
+Unique Song,https://uniquesong.com/,Custom gift studio,Varies by promo,No,7 days,49-59 (homepage FAQs),Verify checkout,Primarily English,2026-12-22
+ForeverSongs,https://foreversongs.com/,Custom gift studio,Varies by tier,No,Multi-day,Extra,Verify checkout,Primarily English,2026-11

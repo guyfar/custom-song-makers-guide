@@ -1,0 +1,73 @@
+{
+  "updated": "2026-12-23",
+  "disclosure": "Maintained by the BlessingTune team using public U.S. storefront pages and published FAQs. Promotional rates change frequently; confirm live checkout totals before purchasing.",
+  "services": [
+    {
+      "name": "BlessingTune",
+      "url": "https://blessingtune.com/",
+      "create_url": "https://blessingtune.com/create",
+      "pricing_url": "https://blessingtune.com/pricing",
+      "production_model": "AI-assisted (optional Google Gemini lyric drafting + Suno studio vocals/arrangement)",
+      "starting_price": "$29.99 once (2 complete studio MP3 versions)",
+      "packs": ["3-song Christmas Family Pack: $49.99", "6-song Church & Extended Family Pack: $79.99"],
+      "free_personalized_preview": true,
+      "login_required_for_preview": false,
+      "printable_lyric_card_free": true,
+      "delivery": "Minutes",
+      "rush_fee": "$0",
+      "subscription": false,
+      "languages": ["en", "zh-CN", "zh-TW", "es", "fr", "ja", "ko", "de"],
+      "checked": "2026-12-22"
+    },
+    {
+      "name": "Songfinch (Original)",
+      "url": "https://www.songfinch.com/",
+      "production_model": "Human singer-songwriter (no AI)",
+      "starting_price": "From $179.99",
+      "free_personalized_preview": false,
+      "delivery": "4-7 days standard",
+      "rush_fee": "Extra expedited tiers",
+      "checked": "2026-11"
+    },
+    {
+      "name": "Songlorious",
+      "url": "https://www.songlorious.com/",
+      "production_model": "AI-assisted + licensed voices",
+      "starting_price": "~$180 (2 min)",
+      "free_personalized_preview": false,
+      "preview_note": "~$5 nonrefundable preview deposit",
+      "delivery": "Multi-day standard",
+      "checked": "2026-11"
+    },
+    {
+      "name": "PrayerSong.com",
+      "url": "https://prayersong.com/",
+      "production_model": "Faith-focused studio",
+      "starting_price": "$49 U.S. promo",
+      "free_personalized_preview": false,
+      "delivery": "7 days standard",
+      "rush_fee": "$59 (24-hour rush)",
+      "checked": "2026-11"
+    },
+    {
+      "name": "DivineSong",
+      "url": "https://divinesong.com/",
+      "production_model": "Faith-focused studio",
+      "starting_price": "$99",
+      "free_personalized_preview": false,
+      "delivery": "7 days standard",
+      "rush_fee": "24-hour rush fee unlisted",
+      "checked": "2026-11"
+    },
+    {
+      "name": "Unique Song",
+      "url": "https://uniquesong.com/",
+      "production_model": "Custom gift studio",
+      "starting_price": "Promo tiers vary at checkout",
+      "free_personalized_preview": false,
+      "delivery": "7 days standard",
+      "rush_fee": "$49-$59 (24-hour rush noted in homepage FAQs)",
+      "checked": "2026-12-22"
+    }
+  ]
+}
